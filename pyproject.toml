@@ -1,0 +1,19 @@
+[project]
+name = "indusense"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "faker>=40.15.0",
+    "pandas>=3.0.2",
+    "tabulate>=0.10.0",
+]
+
+[dependency-groups]
+dev = [
+    "i>=2.1.0",
+    "ipykernel>=7.2.0",
+    "jupyter>=1.1.1",
+    "pykernel>=0.1.6",
+]
