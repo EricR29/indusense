@@ -8,3 +8,7 @@ wheels/
 
 # Virtual environments
 .venv
+
+# DOn't sycnhroize data files
+dataset/
+schema_base_donnees_indusense.drawio
